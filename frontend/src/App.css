@@ -1,0 +1,23 @@
+.App {
+  text-align: center;
+  background-color: #282c34;
+  min-height: 100vh;
+  color: white;
+  padding: 40px;
+}
+
+.App-header {
+  font-size: calc(10px + 2vmin);
+}
+
+button {
+  background: #61dafb;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #21a1f1;
+}
